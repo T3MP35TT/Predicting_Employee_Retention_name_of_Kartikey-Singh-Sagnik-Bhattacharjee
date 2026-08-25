@@ -85,7 +85,7 @@ Predicting_Employee_Retention
 │
 ├── Predicting_Employee_Retention.ipynb
 ├── Predicting_Employee_Retention_Report.pdf
-├── Predicting_Employee_Retention_Presentation.pptx
+├── Predicting_Employee_Retention.zip
 └── README.md
 ```
 
